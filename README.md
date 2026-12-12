@@ -30,6 +30,12 @@
 
 ---
 
+<p align="center">
+  <img src="assets/demo.gif" alt="One command sets up a dealership with sample data, then /attention in Claude Code lists what needs a decision today" width="900">
+</p>
+
+<p align="center"><em>A real run: one command, a dealership with sample data, then <code>/attention</code> in Claude Code.</em></p>
+
 Most small businesses pay for an industry system they mostly use as a database with screens on it: the dealer system, the practice system, the strata system, the job costing system. The screens were only there because the database was hard to talk to. With Claude Code, it isn't.
 
 Business OS gives you that system as plain Postgres tables you own, plus a set of Claude Code commands that know the job. You ask in plain English ("who owes us money and how late are they", "which units on the yard have no paperwork") and it runs the right query, checks the rules of your industry, and drafts the follow-up for a person to send.
