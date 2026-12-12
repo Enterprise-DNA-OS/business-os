@@ -54,7 +54,11 @@ if (cmd === 'list') {
   const p = find(a1);
   const dest = path.resolve(a2 || p.name);
   if (existsSync(dest) && readdirSync(dest).length) { console.error(`${dest} is not empty. Pick a new folder.`); process.exit(1); }
-  cpSync(p.dir, dest, { recursive: true, filter: (src) => !/[\\/](node_modules|\.data)([\\/]|$)/.test(src) });
+  // Test the path inside the pack only: under npx the pack itself sits in a node_modules folder.
+  cpSync(p.dir, dest, { recursive: true, filter: (src) => !/(^|[\\/])(node_modules|\.data)([\\/]|$)/.test(path.relative(p.dir, src)) });
+  // npm strips .gitignore files from installed packages, so put one back.
+  const gi = path.join(dest, '.gitignore');
+  if (!existsSync(gi)) writeFileSync(gi, 'node_modules/\n.data/\n.env\n.env.local\n');
   // The pack becomes its own project: its own name, its own git history.
   const pkgFile = path.join(dest, 'package.json');
   const pkg = JSON.parse(readFileSync(pkgFile, 'utf8'));
