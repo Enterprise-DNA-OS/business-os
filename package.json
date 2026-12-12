@@ -1,0 +1,19 @@
+{
+  "name": "business-os",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source business systems that are just a database and Claude Code. Fifteen industries, one repo.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Enterprise DNA (https://www.enterprisedna.co)",
+  "repository": "github:Enterprise-DNA-OS/business-os",
+  "engines": { "node": ">=20" },
+  "bin": { "business-os": "bin/business-os.mjs" },
+  "workspaces": ["packs/*"],
+  "scripts": {
+    "list": "node bin/business-os.mjs list",
+    "new": "node bin/business-os.mjs new",
+    "demo": "node bin/business-os.mjs demo",
+    "test": "node bin/business-os.mjs test"
+  }
+}

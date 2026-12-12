@@ -1,0 +1,10 @@
+{
+  "_": "Your company on every schedule, claim, notice and report. Change these and run `npm run docs` or `npm run view`.",
+  "business_name": "Ridgeline Construction Ltd (demo)",
+  "logo_path": "",
+  "primary": "#28435a",
+  "accent": "#d17a22",
+  "ink": "#0b0c18",
+  "paper": "#ffffff",
+  "footer_line": "Prepared with Construction Projects for Claude Code."
+}
